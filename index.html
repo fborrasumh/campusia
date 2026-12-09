@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusIA</title>
+<meta name="claude:search" content="Propuesta de servicio para convertir una universidad en una universidad impulsada por IA: una app de aprendizaje con IA por asignatura en un grado elegido y la transferencia de herramientas y formación para desplegar el resto de grados. Página tipo informe con hoja de ruta, tablas de presupuesto, herramientas e indicadores. Es una memoria de proyecto de innovación docente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, sobria, una propuesta para un equipo de gobierno.
+   IDEA: memoria de proyecto impresa, con una hoja de ruta como lámina central.
+   PICTURE: hoja de ruta de un grado a toda la universidad.
+   COLOUR and TYPE: blanco, tinta, verde clínico y un acento coral; Source Serif 4 + Inter.
+   LAYOUT: portada con lámina, enlaces de sección, bandas de texto con tablas. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1716);--ink:light-dark(#14211f,#e7efed);--mut:light-dark(#4d5e5b,#9fb2ae);--line:light-dark(#d6e0de,#2a3a37);--pan:light-dark(#eef5f3,#16221f);--tea:light-dark(#0b6e63,#4cc2b2);--acc:light-dark(#c2410c,#fb8a5a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;line-height:1.08;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(26px,3.2vw,34px)}p{margin:0 0 1em;max-width:70ch}a{color:var(--tea)}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+table{border-collapse:collapse;width:100%;margin:8px 0 18px;font-size:15px}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}th{font-weight:600;background:var(--pan)}td.n,th.n{text-align:right;white-space:nowrap}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--mut)}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.hero{background:var(--pan);border-bottom:1px solid var(--line)}
+.kick{color:var(--tea);font-weight:600;margin:0 0 10px}
+.hero h1{font-size:clamp(36px,5.4vw,52px)}
+.lead{font-size:clamp(17px,1.8vw,19px);max-width:62ch}
+.meta{color:var(--mut);font-size:14.5px;margin-top:6px}
+.road{margin-top:28px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+.road svg{display:block;width:100%;height:auto}
+.road-list{display:none}
+@media(max-width:600px){.road svg{display:none}.road-list{display:block;margin:0;padding-left:18px}}
+</style>
+<header class="band hero"><div class="wrap">
+  <p class="kick">Propuesta de servicio para universidades</p>
+  <h1>CampusIA: de un grado a toda la universidad impulsada por IA</h1>
+  <p class="lead">La universidad elige un grado y recibe una app de aprendizaje con IA para cada asignatura, diseñada con su profesorado. Con ella llegan las herramientas y la formación para que su propio equipo despliegue el resto de grados. El sistema ya funciona en la Universidad Miguel Hernández de Elche (UMH).</p>
+  <p class="meta">Fernando Borrás Rocher · Universidad Miguel Hernández de Elche · diciembre de 2026</p>
+  <div class="road" role="img" aria-label="Hoja de ruta: piloto de demostración, decisión y elección del grado, implantación en el grado elegido con transferencia, y despliegue del resto de grados por el equipo propio">
+    <svg viewBox="0 0 760 236" aria-hidden="true" font-family="Inter,system-ui,sans-serif" font-size="12.5">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--mut)"/></marker></defs>
+      <g fill="none" stroke="var(--mut)" stroke-width="1.25"><path d="M216 74H262" marker-end="url(#ar)"/><path d="M498 74H544" marker-end="url(#ar)"/></g>
+      <rect x="8" y="10" width="208" height="128" rx="8" fill="none" stroke="var(--line)" stroke-width="1.25"/>
+      <rect x="266" y="10" width="232" height="128" rx="8" fill="var(--tea)" fill-opacity=".12" stroke="var(--tea)" stroke-width="2"/>
+      <rect x="548" y="10" width="204" height="128" rx="8" fill="var(--pan)" stroke="var(--tea)" stroke-width="1.25" stroke-dasharray="5 4"/>
+      <g fill="var(--ink)">
+        <text x="24" y="40" font-size="14.5" font-weight="600">1. Piloto</text><text x="24" y="62" fill="var(--mut)">unos 3 meses</text><text x="24" y="86">Demostración de las</text><text x="24" y="104">apps de la UMH</text><text x="24" y="128" font-weight="600">3 000 €</text>
+        <text x="282" y="40" font-size="14.5" font-weight="600">2. Grado elegido</text><text x="282" y="62" fill="var(--mut)">un año académico</text><text x="282" y="86">Apps de cada asignatura,</text><text x="282" y="104">herramientas y formación</text><text x="282" y="128" font-weight="600">9 000 €</text>
+        <text x="564" y="40" font-size="14.5" font-weight="600">3. Resto de grados</text><text x="564" y="62" fill="var(--mut)">al ritmo de la universidad</text><text x="564" y="86">Equipo propio de</text><text x="564" y="104">la universidad</text><text x="564" y="128" font-weight="600">sin coste de servicio</text>
+      </g>
+      <line x1="241" y1="84" x2="241" y2="168" stroke="var(--acc)" stroke-width="1.25" stroke-dasharray="4 4"/>
+      <path d="M241 168l12 12l-12 12l-12-12z" fill="var(--bg)" stroke="var(--acc)" stroke-width="1.5"/>
+      <g text-anchor="middle"><text x="241" y="212" font-weight="600" fill="var(--ink)">Decisión de la universidad</text><text x="241" y="228" fill="var(--mut)" font-size="12">y elección del grado</text></g>
+    </svg>
+    <ol class="road-list">
+      <li><b>Piloto</b> (unos 3 meses): demostración de las apps de la UMH · 3 000 €</li>
+      <li><b>Decisión de la universidad</b> y elección del grado</li>
+      <li><b>Grado elegido</b> (un año académico): apps de cada asignatura, herramientas y formación · 9 000 €</li>
+      <li><b>Resto de grados</b>: los despliega el equipo propio de la universidad, sin coste de servicio</li>
+    </ol>
+  </div>
+</div></header>
+
+<style>
+.nav{position:static;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px);display:flex;gap:18px;font-size:14.5px}
+.nav a{text-decoration:none;color:var(--mut)}.nav a:hover,.nav a:focus-visible{color:var(--tea)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+</style>
+<nav class="nav scroll"><a href="#resumen">Resumen</a><a href="#momento">El momento</a><a href="#umh">Lo que ya funciona</a><a href="#ejemplos">Ejemplos</a><a href="#grado">Elegir el grado</a><a href="#herramientas">Herramientas</a><a href="#proceso">Proceso</a><a href="#garantias">Garantías</a><a href="#claves">Claves de IA</a><a href="#presupuesto">Presupuesto</a><a href="#indicadores">Indicadores</a><a href="#peticiones">Siguiente paso</a></nav>
+
+<style>
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:18px 0 22px}
+.fig2{border-top:3px solid var(--tea);background:var(--pan);padding:14px 16px;border-radius:0 0 8px 8px}
+.fig2 b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:clamp(24px,3vw,30px);white-space:nowrap}
+.fig2 span{color:var(--mut);font-size:14.5px}
+ul.clean{padding-left:20px;max-width:72ch}ul.clean li{margin-bottom:8px}
+</style>
+<section class="band" id="resumen"><div class="wrap">
+  <h2>Un grado como punto de partida, toda la universidad como destino</h2>
+  <div class="figs">
+    <div class="fig2"><b>3 000 €</b><span>fase piloto: demostración de las apps de la UMH</span></div>
+    <div class="fig2"><b>9 000 €</b><span>implantación en el grado elegido, con herramientas y formación</span></div>
+    <div class="fig2"><b>0 €</b><span>de servicio por cada grado que despliegue después la universidad</span></div>
+  </div>
+  <ul class="clean">
+    <li><b>Fase piloto:</b> demostración de las apps de asignatura de la UMH al equipo de gobierno y al profesorado, con acceso de prueba y ayuda para elegir el grado.</li>
+    <li><b>Implantación:</b> una app con IA por asignatura del grado elegido, diseñada con el profesorado responsable, más apps transversales para todo el grado.</li>
+    <li><b>Transferencia, incluida:</b> RediseñIA, la fábrica de apps con la skill Forja y la formación de un equipo propio para desplegar los demás grados.</li>
+    <li><b>Calidad:</b> todo contenido entra como «pendiente de revisión» y no cuenta para la nota hasta que el profesor lo aprueba. La IA da feedback y simula, pero nunca califica.</li>
+  </ul>
+</div></section>
+
+<section class="band" id="momento" style="background:var(--pan)"><div class="wrap">
+  <h2>La IA ya está en todas las aulas</h2>
+  <p>Los estudiantes de todos los grados ya estudian con IA. Si la universidad no les ofrece herramientas por asignatura, usarán chatbots genéricos, sin criterio docente ni comprobación del contenido.</p>
+  <p>Las estrategias nacionales de IA y organismos como la UNESCO piden integrar la IA en la educación superior con supervisión humana. La Universidad de Florida ha integrado la IA en todo su currículo («AI-Infused Curriculum»).</p>
+  <p>CampusIA propone ese salto con herramientas que ya existen y funcionan, y deja a la universidad la capacidad de seguir sola.</p>
+</div></section>
+
+<section class="band" id="umh"><div class="wrap">
+  <h2>Lo que ya funciona en la UMH</h2>
+  <p>La universidad no contrata un desarrollo desde cero: el sistema está probado en la UMH en grados muy distintos.</p>
+  <table class="stack"><thead><tr><th>Componente</th><th>Estado en la UMH</th></tr></thead><tbody>
+    <tr><td>Apps de asignatura (Forja)</td><td>Más de 200 herramientas en el catálogo, con apps de asignatura en 16 grados y 9 másteres de la UMH. Cada app tiene DOI en Zenodo y el profesorado como coautor</td></tr>
+    <tr><td>Programa de facultad</td><td><a href="https://fborrasumh.github.io/medicinia/">MedicinIA</a>: 11 apps de asignatura y 12 apps transversales en la Facultad de Medicina</td></tr>
+    <tr><td>RediseñIA</td><td>Herramienta publicada con DOI que convierte la guía docente en una ficha de rediseño con IA</td></tr>
+    <tr><td>Fábrica</td><td>Proceso automatizado que construye cada noche las apps a partir de las fichas revisadas</td></tr>
+  </tbody></table>
+</div></section>
+
+<style>
+.grid-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin:18px 0}
+.gcard{padding:16px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.ghead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}
+.ghead b{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.2}
+.ghead span{font-size:13px;font-weight:600;color:var(--tea);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips a{font-size:13.5px;padding:5px 10px;border-radius:999px;background:var(--pan);color:var(--ink);text-decoration:none;border:1px solid var(--line);min-height:32px;display:inline-flex;align-items:center}
+.chips a:hover,.chips a:focus-visible{border-color:var(--tea);color:var(--tea)}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin:6px 0 4px}
+.stats div b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:clamp(30px,4vw,40px);line-height:1;color:var(--tea)}
+.stats div span{font-size:14px;color:var(--mut)}
+</style>
+<section class="band" id="ejemplos" style="background:var(--pan)"><div class="wrap">
+  <h2>16 grados de la UMH, el mismo sistema</h2>
+  <div class="stats"><div><b>16</b><span>grados</span></div><div><b>9</b><span>másteres</span></div><div><b>+200</b><span>herramientas en el catálogo</span></div></div>
+  <p>El sistema ya funciona en grados de las ciencias de la salud, las ciencias, la ingeniería y las ciencias sociales y jurídicas. Cada etiqueta abre la app en el navegador.</p>
+  <div class="grid-g">
+    <div class="gcard"><div class="ghead"><b>Medicina</b><span>13 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/sindromia/" title="Patología General, 1931">SindromIA</a><a href="https://fborrasumh.github.io/inmunia/" title="Inmunología, 1947">InmunIA</a><a href="https://fborrasumh.github.io/endocrinia/" title="Endocrinología y Nutrición, 1957">EndocrinIA</a><a href="https://fborrasumh.github.io/familia/" title="Medicina Familiar, 1960">FamilIA</a><a href="https://fborrasumh.github.io/preventia/" title="Medicina Preventiva, 1963">PreventIA</a><a href="https://fborrasumh.github.io/bioestadistica/" title="1964">Bioestadística</a><a href="https://fborrasumh.github.io/biopyia/" title="Bioestadística con Python">BioPyIA</a><a href="https://fborrasumh.github.io/nefria/" title="Nefrourinario">NefrIA</a><a href="https://fborrasumh.github.io/moleculia/" title="Bioquímica I">MoleculIA</a><a href="https://fborrasumh.github.io/metabolia/" title="Bioquímica II">MetabolIA</a><a href="https://fborrasumh.github.io/psicomedia/" title="Psicología">PsicoMedIA</a><a href="https://fborrasumh.github.io/itineraria/" title="Historia de la Medicina">ItinerarIA</a><a href="https://fborrasumh.github.io/pymedia/" title="Python con casos clínicos">PyMedIA</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Enfermería</b><span>3 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/plancuidados_ai/" title="Plan de Cuidados">Plan de Cuidados</a><a href="https://fborrasumh.github.io/casoseir_ai/" title="Casos EIR">Casos EIR</a><a href="https://fborrasumh.github.io/calcdosis_ai/" title="Farmacología">CalcDosis</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Fisioterapia</b><span>2 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/casosfisio_ai/" title="Casos Fisioterapia">Casos Fisioterapia</a><a href="https://fborrasumh.github.io/razonamientofisio_ai/" title="Razonamiento Fisio">Razonamiento Fisio</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Podología</b><span>3 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/estancias_podologia/" title="evaluación de prácticas">Estancias Podología</a><a href="https://fborrasumh.github.io/casospodo_ai/" title="Casos Podología">Casos Podología</a><a href="https://fborrasumh.github.io/piediabetico_ai/" title="Pie Diabético">Pie Diabético</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Terapia Ocupacional</b><span>3 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/salubria/" title="Salud Pública, 2071">SalubrIA</a><a href="https://fborrasumh.github.io/casosto_ai/" title="Casos TO">Casos TO</a><a href="https://fborrasumh.github.io/modelosto_ai/" title="Modelos TO">Modelos TO</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Farmacia</b><span>5 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/inorganicia/" title="Química General e Inorgánica, 1159">InorgánicIA</a><a href="https://fborrasumh.github.io/farmacoforia/" title="Química Farmacéutica I">FarmacoforIA</a><a href="https://fborrasumh.github.io/galenia/" title="Galénica II, 1680">GalenIA</a><a href="https://fborrasumh.github.io/disolvia/" title="Fisicoquímica">DisolvIA</a><a href="https://fborrasumh.github.io/laboratoria/" title="Técnicas de Laboratorio">LaboratorIA</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Biotecnología</b><span>4 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/ingenia/" title="Ingeniería Genética, 1401">IngenIA</a><a href="https://fborrasumh.github.io/proteomia/" title="Proteómica, 1410">ProteomIA</a><a href="https://fborrasumh.github.io/proteia/" title="Proteínas">ProteIA</a><a href="https://fborrasumh.github.io/virologia/" title="Virología">VirologIA</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Ciencia y Tecnología de los Alimentos</b><span>3 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/funcionalia/" title="Alimentos Funcionales, 1548">FuncionalIA</a><a href="https://fborrasumh.github.io/fisicoquimia/" title="Propiedades fisicoquímicas, 1536">FisicoquimIA</a><a href="https://fborrasumh.github.io/nutriquest/" title="Valoración Nutricional">NutriQuest</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Derecho</b><span>4 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/iushistoria/" title="Historia del Derecho, 1193">IusHistorIA</a><a href="https://fborrasumh.github.io/curia/" title="Historia del Derecho">CurIA</a><a href="https://fborrasumh.github.io/administrativia/" title="Derecho Administrativo I">AdministrativIA</a><a href="https://fborrasumh.github.io/mercantia/" title="Derecho del Mercado y Concursal, 1427">MercantIA</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Seguridad Pública y Privada</b><span>1 app</span></div><div class="chips"><a href="https://fborrasumh.github.io/ciberdelincuencia/" title="Cibercrimen y Ciberseguridad, 8059">CiberdelincuencIA</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Administración y Dirección de Empresas</b><span>4 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/internacional/" title="Economía Internacional, 2169">Internacional</a><a href="https://fborrasumh.github.io/casoia/" title="Contabilidad">CasoIA</a><a href="https://fborrasumh.github.io/culturia/" title="Marketing Internacional">CulturIA</a><a href="https://fborrasumh.github.io/internacionalia/" title="internacionalización de empresas">InternacionalIA</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Periodismo</b><span>2 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/statperiodismo/" title="Estadística, 1200">StatPeriodismo</a><a href="https://fborrasumh.github.io/consultoria/" title="prácticas de comunicación">ConsultorIA</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Ciencias de la Actividad Física y del Deporte</b><span>3 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/controlmotoria/" title="Control Motor, 949">ControlMotorIA</a><a href="https://fborrasumh.github.io/planificaia/" title="planificación del entrenamiento">PlanificaIA</a><a href="https://fborrasumh.github.io/planificaia-docente/" title="evaluación por rúbrica">PlanificaIA Docente</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Ingeniería Eléctrica</b><span>3 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/normativia/" title="normativa de baja tensión">NormativIA</a><a href="https://fborrasumh.github.io/isomorfia/" title="automatización con GRAFCET">IsomorfIA</a><a href="https://fborrasumh.github.io/circuitia/" title="análisis de circuitos">CircuitIA</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Gestión, Tecnología y Moda</b><span>1 app</span></div><div class="chips"><a href="https://fborrasumh.github.io/originalia/" title="propiedad intelectual y moda">OriginalIA</a></div></div>
+    <div class="gcard"><div class="ghead"><b>Ciencia de Datos e Inteligencia Artificial</b><span>39 apps</span></div><div class="chips"><a href="https://fborrasumh.github.io/grado_datos_ai/" title="39 apps de autoaprendizaje">CDIA·Suite</a></div></div>
+  </div>
+  <p>También hay apps en másteres de la UMH: <a href="https://fborrasumh.github.io/masterurgencias_ai/">Medicina de Urgencias y Emergencias</a>; <a href="https://fborrasumh.github.io/mastermedcli_ai/">Investigación en Medicina Clínica</a>; <a href="https://fborrasumh.github.io/masteratencionprimaria_ai/">Investigación en Atención Primaria</a>; <a href="https://fborrasumh.github.io/mba_ai/">MBA</a>; <a href="https://fborrasumh.github.io/optimizia/">Estadística Computacional y Ciencia de Datos</a>; <a href="https://fborrasumh.github.io/calidadia/">Ingeniería Agronómica</a>; <a href="https://fborrasumh.github.io/agroindustria/">Gestión y Diseño de Proyectos e Instalaciones</a>; <a href="https://fborrasumh.github.io/esteticia/">Medicina Estética</a>; <a href="https://fborrasumh.github.io/secundaria/">Profesorado de Educación Secundaria</a>. El resto puede consultarse en el <a href="https://fborrasumh.github.io/ia/">catálogo completo</a>.</p>
+</div></section>
+
+<section class="band" id="grado"><div class="wrap">
+  <h2>La universidad elige el grado con el que empezar</h2>
+  <p>La fase piloto ayuda a decidirlo con estos criterios:</p>
+  <table class="stack"><thead><tr><th>Criterio</th><th>Por qué importa</th></tr></thead><tbody>
+    <tr><td>Profesorado dispuesto</td><td>El profesor responsable revisa su ficha y su app: un grado con equipo motivado avanza más rápido</td></tr>
+    <tr><td>Práctica difícil de entrenar</td><td>Casos, entrevistas, problemas o simulaciones que hoy no caben en el aula sacan más partido a la IA</td></tr>
+    <tr><td>Número de estudiantes</td><td>Más estudiantes, más impacto y más datos para medir resultados</td></tr>
+    <tr><td>Valor estratégico</td><td>Un grado de referencia sirve de escaparate para el resto</td></tr>
+  </tbody></table>
+  <p>CampusIA se ajusta al plan de estudios del grado elegido: semestres o cuatrimestres, metodología docente e idioma de la docencia (español, inglés o portugués).</p>
+</div></section>
+
+<section class="band" id="herramientas" style="background:var(--pan)"><div class="wrap">
+  <h2>Las herramientas que recibe la universidad</h2>
+  <p>Al terminar el primer grado, la universidad puede desplegar el resto por su cuenta, sin coste de servicio ni licencias.</p>
+  <table class="stack"><thead><tr><th>Herramienta</th><th>Qué permite</th></tr></thead><tbody>
+    <tr><td>RediseñIA</td><td>Que cada profesor convierta la guía docente de su asignatura en una ficha de rediseño con IA</td></tr>
+    <tr><td>Fábrica y skill Forja</td><td>Convertir las fichas revisadas en apps publicables, con los mismos controles de calidad que en la UMH</td></tr>
+    <tr><td>Formación de un equipo propio</td><td>Talleres prácticos para el equipo que designe la universidad: RediseñIA, fábrica, revisión por el profesorado y publicación con DOI. El equipo despliega con acompañamiento las últimas asignaturas del primer grado.</td></tr>
+  </tbody></table>
+  <p>Para usar la fábrica, la universidad necesita su propia suscripción a una herramienta de IA para programar y una cuenta institucional para publicar las apps. Esos costes son de la universidad.</p>
+</div></section>
+
+<style>
+ol.steps{counter-reset:s;list-style:none;padding:0;max-width:760px}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 18px 52px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--tea);color:var(--bg);font-weight:600;display:grid;place-items:center}
+</style>
+<section class="band" id="proceso"><div class="wrap">
+  <h2>De la guía docente a la app en cinco pasos</h2>
+  <p>Una app hecha solo con el programa digitaliza el temario, pero no transforma la asignatura. Por eso cada app, también las que haga después el equipo de la universidad, pasa por cinco pasos:</p>
+  <ol class="steps">
+    <li><b>Ficha RediseñIA.</b> El profesor sube la guía docente y la IA le pregunta solo lo que falta: puntos críticos, práctica que falta, patrones de IA, encaje en la evaluación y material propio. El profesor decide cada punto.</li>
+    <li><b>Comprobación.</b> El código verifica que lo que afirma la ficha procede de la guía o de las respuestas del profesor.</li>
+    <li><b>Construcción nocturna.</b> La fábrica convierte la ficha en app y aplica controles automáticos: contenido mínimo, idiomas completos y ninguna clave en el código.</li>
+    <li><b>Revisión del profesor.</b> La app se publica como «pendiente de revisión» y el profesor aprueba, corrige o retira cada contenido.</li>
+    <li><b>Publicación.</b> Sin nada pendiente, la app recibe DOI y puede contar para la nota.</li>
+  </ol>
+  <p>El trabajo técnico corre a cargo del servicio en el primer grado y del equipo propio de la universidad en los siguientes.</p>
+</div></section>
+
+<section class="band" id="garantias" style="background:var(--pan)"><div class="wrap">
+  <h2>Reglas y garantías</h2>
+  <ul class="clean">
+    <li><b>La nota la pone siempre el profesorado.</b> La IA da feedback y simula, pero no califica, como recomiendan los marcos internacionales: el Reglamento europeo de IA considera de alto riesgo los sistemas que evalúan el aprendizaje.</li>
+    <li><b>Contenido revisado.</b> Cada caso, pregunta o imagen empieza como «pendiente» y no cuenta para la nota hasta su aprobación.</li>
+    <li><b>Todo lo evaluable funciona sin IA.</b> La IA suma, pero no es requisito para aprobar.</li>
+    <li><b>Privacidad.</b> Las apps no tienen servidor: el progreso queda en el navegador y no se envía ningún dato identificativo a la IA.</li>
+    <li><b>Autoría.</b> Cada app lleva DOI y al profesorado de la universidad como coautor, con su ORCID.</li>
+    <li><b>Código abierto.</b> Licencia MIT en un repositorio de la universidad. La universidad paga el diseño, la implantación y la formación, no una licencia, y no depende del proveedor para seguir usando ni ampliando las apps.</li>
+  </ul>
+</div></section>
+
+<section class="band" id="claves"><div class="wrap">
+  <h2>Quién paga el uso de la IA</h2>
+  <table class="stack"><thead><tr><th></th><th>A. Clave de cada estudiante (recomendado)</th><th>B. Clave institucional</th></tr></thead><tbody>
+    <tr><td>Quién paga</td><td>Cada estudiante, con su propia cuenta en el proveedor de IA</td><td>La universidad, directamente al proveedor de IA</td></tr>
+    <tr><td>Coste para la universidad</td><td>Ninguno</td><td>Variable: estimación orientativa de 2–5 € por estudiante y cuatrimestre</td></tr>
+    <tr><td>Control del gasto</td><td>Cada estudiante decide cuánto la usa; la universidad no asume un gasto que no puede prever</td><td>Depende del uso real, que la universidad no puede controlar ni prever; solo puede fijar un tope mensual</td></tr>
+    <tr><td>Equidad</td><td>Nadie suspende por no tener clave: todo lo evaluable funciona sin IA</td><td>Todo el alumnado accede por igual</td></tr>
+  </tbody></table>
+  <p>Recomendación: modelo A. El coste de la IA depende de cuánto la use cada estudiante, y la universidad no puede controlarlo ni preverlo. Con la clave propia no asume ese riesgo, que además crecería con cada grado que despliegue.</p>
+</div></section>
+
+<section class="band" id="presupuesto" style="background:var(--pan)"><div class="wrap">
+  <h2>Presupuesto: 12 000 € para empezar y seguir sola</h2>
+  <p>3 000 € de la fase piloto y 9 000 € de la implantación en el grado elegido, con herramientas y formación incluidas. La implantación solo se contrata si la universidad lo decide tras la demostración.</p>
+  <table class="stack"><thead><tr><th>Fase</th><th>Periodo</th><th>Alcance</th><th class="n">€</th></tr></thead><tbody>
+    <tr><td>1. Piloto: demostración</td><td>unos 3 meses</td><td>Sesiones en línea de demostración de las apps de la UMH, acceso de prueba y apoyo para elegir el grado</td><td class="n">3 000</td></tr>
+    <tr><td>2. Implantación en el grado elegido</td><td>un año académico</td><td>Ficha RediseñIA y app para cada asignatura, apps transversales, catálogo para el campus virtual y talleres. Incluye la entrega de RediseñIA, la fábrica y la skill Forja, y la formación del equipo propio.</td><td class="n">9 000</td></tr>
+    <tr><td><b>Total</b></td><td></td><td></td><td class="n"><b>12 000</b></td></tr>
+    <tr><td>Resto de grados</td><td>cuando decida la universidad</td><td>Desplegados por el equipo propio de la universidad</td><td class="n">sin coste de servicio</td></tr>
+  </tbody></table>
+  <ul class="clean">
+    <li><b>Pago:</b> 50 % al inicio de cada fase y 50 % a su entrega.</li>
+    <li><b>No incluido:</b> el consumo de IA de las apps, que paga cada estudiante; la suscripción a la herramienta de IA que usa la fábrica, el tiempo del equipo propio y los impuestos. Importes válidos durante seis meses desde el envío.</li>
+  </ul>
+</div></section>
+
+<section class="band" id="indicadores"><div class="wrap">
+  <h2>Indicadores de la implantación y la transferencia</h2>
+  <p>Se informan al final de cada cuatrimestre.</p>
+  <table class="stack"><thead><tr><th>Indicador</th><th class="n">Umbral</th></tr></thead><tbody>
+    <tr><td>Contenido revisado por el profesor antes de usarse en la evaluación</td><td class="n">100 %</td></tr>
+    <tr><td>Estudiantes activos (al menos un informe de la app)</td><td class="n">≥ 70 %</td></tr>
+    <tr><td>Satisfacción del alumnado</td><td class="n">≥ 4 / 5</td></tr>
+    <tr><td>Profesorado que repite el curso siguiente</td><td class="n">≥ 80 %</td></tr>
+    <tr><td>Asignaturas del primer grado desplegadas por el equipo propio, con acompañamiento</td><td class="n">≥ 3</td></tr>
+    <tr><td>Artículos y congresos con datos de aprendizaje y coautoría de la universidad</td><td class="n">1 + 1 por año</td></tr>
+  </tbody></table>
+</div></section>
+
+<style>
+.ask{background:var(--tea);color:#fff}.ask h2,.ask a{color:#fff}.ask ol{max-width:70ch;padding-left:22px}.ask li{margin-bottom:6px}
+.src{font-size:14px;color:var(--mut)}.src ul{padding-left:18px}
+</style>
+<section class="band ask" id="peticiones"><div class="wrap">
+  <h2>Para empezar basta con aprobar la fase piloto</h2>
+  <ol>
+    <li>Aprobar la fase piloto de demostración (3 000 €).</li>
+    <li>Designar un interlocutor en el equipo de gobierno.</li>
+    <li>Convocar a las sesiones de demostración al profesorado de los grados candidatos.</li>
+    <li>Tras la demostración, elegir el grado y decidir sobre la implantación (9 000 €).</li>
+    <li>Si se implanta: designar el equipo propio que se formará, aprobar el modelo de clave propia del estudiante, habilitar un espacio en el campus virtual y reconocer la participación del profesorado como innovación docente.</li>
+  </ol>
+  <p><b>Siguiente paso:</b> una reunión en línea de 45 minutos con el equipo de gobierno para ver las apps en funcionamiento.</p>
+  <p>Fernando Borrás Rocher · Universidad Miguel Hernández de Elche · ORCID 0000-0002-5519-4573 · f.borras@umh.es</p>
+</div></section>
+
+<footer class="band src"><div class="wrap">
+  <b>Fuentes</b>
+  <ul>
+    <li><a href="https://fborrasumh.github.io/medicinia/">Propuesta MedicinIA, Facultad de Medicina UMH</a></li>
+    <li><a href="https://fborrasumh.github.io/ia/">Herramientas IA para la academia: catálogo de apps (UMH)</a></li>
+  </ul>
+</div></footer>
+</body>
+</html>
