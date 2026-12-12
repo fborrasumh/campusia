@@ -75,7 +75,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
 .nav a{text-decoration:none;color:var(--mut)}.nav a:hover,.nav a:focus-visible{color:var(--tea)}
 @media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
 </style>
-<nav class="nav scroll"><a href="#resumen">Resumen</a><a href="#momento">El momento</a><a href="#umh">Lo que ya funciona</a><a href="#ejemplos">Ejemplos</a><a href="#grado">Elegir el grado</a><a href="#herramientas">Herramientas</a><a href="#proceso">Proceso</a><a href="#garantias">Garantías</a><a href="#claves">Claves de IA</a><a href="#presupuesto">Presupuesto</a><a href="#indicadores">Indicadores</a><a href="#peticiones">Siguiente paso</a></nav>
+<nav class="nav scroll"><a href="#resumen">Resumen</a><a href="#momento">El momento</a><a href="#evidencia">Evidencia</a><a href="#umh">Lo que ya funciona</a><a href="#ejemplos">Ejemplos</a><a href="#grado">Elegir el grado</a><a href="#herramientas">Herramientas</a><a href="#proceso">Proceso</a><a href="#garantias">Garantías</a><a href="#claves">Claves de IA</a><a href="#presupuesto">Presupuesto</a><a href="#indicadores">Indicadores</a><a href="#peticiones">Siguiente paso</a></nav>
 
 <style>
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:18px 0 22px}
@@ -104,6 +104,42 @@ ul.clean{padding-left:20px;max-width:72ch}ul.clean li{margin-bottom:8px}
   <p>Los estudiantes de todos los grados ya estudian con IA. Si la universidad no les ofrece herramientas por asignatura, usarán chatbots genéricos, sin criterio docente ni comprobación del contenido.</p>
   <p>Las estrategias nacionales de IA y organismos como la UNESCO piden integrar la IA en la educación superior con supervisión humana. La Universidad de Florida ha integrado la IA en todo su currículo («AI-Infused Curriculum»).</p>
   <p>CampusIA propone ese salto con herramientas que ya existen y funcionan, y deja a la universidad la capacidad de seguir sola.</p>
+</div></section>
+
+<style>
+.ev{width:100%;max-width:640px;border-collapse:collapse;margin:14px 0 6px;font-size:15px}
+.ev th,.ev td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right}
+.ev th:first-child,.ev td:first-child{text-align:left}
+.ev .mal{color:#B3261E;font-weight:700}.ev .bien{color:var(--tea);font-weight:700}
+.encargo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin:16px 0}
+.encargo div{border-top:3px solid var(--tea);background:var(--pan);padding:12px 14px;border-radius:0 0 8px 8px}
+.encargo div:last-child{border-top-color:var(--acc)}
+.encargo b{display:block;margin-bottom:4px}
+.cita{font-size:13.5px;color:var(--mut);max-width:80ch}
+</style>
+<section class="band" id="evidencia"><div class="wrap">
+  <h2>Una IA controlada para aprender, no un chatbot sin más</h2>
+  <p>La pregunta no es si los estudiantes usarán IA, sino qué IA. La investigación muestra que el mismo modelo puede mejorar el aprendizaje o empeorarlo, según lo que se le permita hacer.</p>
+
+  <h3>La restricción es la pedagogía</h3>
+  <p>Uno de los estudios más claros es un ensayo controlado con casi 1.000 estudiantes de matemáticas de secundaria en Turquía, en cuatro sesiones de 90 minutos. Un grupo practicó con un ChatGPT sin más (GPT Base), otro con el mismo modelo instruido para dar pistas y no la respuesta, con las soluciones y los errores típicos que aportó el profesorado (GPT Tutor), y otro sin IA.</p>
+  <table class="ev"><thead><tr><th>Cambio frente al grupo sin IA</th><th>GPT Base</th><th>GPT Tutor</th></tr></thead><tbody>
+    <tr><td>Práctica con IA</td><td>+48 %</td><td class="bien">+127 %</td></tr>
+    <tr><td>Examen posterior sin IA</td><td class="mal">−17 %</td><td>≈ 0</td></tr>
+  </tbody></table>
+  <p>Con el chatbot sin restricciones, los estudiantes aprendieron menos que sin IA: la mayoría le pedía directamente la respuesta y copiaba, y además no percibían que aprendían menos. El tutor que no daba la respuesta evitó ese daño (<a href="https://doi.org/10.1073/pnas.2422633122">Bastani et al., PNAS 2025</a>).</p>
+  <p>En Harvard, un ensayo aleatorizado en un curso de física comparó un tutor de IA diseñado con principios pedagógicos (participación activa, control de la carga cognitiva, avance paso a paso por cada parte del problema) con una clase presencial de aprendizaje activo. Con el tutor, la ganancia de aprendizaje fue más del doble, en una mediana de 49 minutos frente a 60, y los estudiantes se sintieron más implicados y motivados (<a href="https://doi.org/10.1038/s41598-025-97652-6">Kestin et al., Scientific Reports 2025</a>). Fueron dos lecciones de un solo curso, y los propios autores advierten que no debe sustituir a la docencia presencial.</p>
+  <p>Antes de la IA generativa ya se sabía que la tutoría bien diseñada funciona: en 50 evaluaciones controladas de sistemas de tutoría inteligentes, los estudiantes superaron a los de clases convencionales en 46, con una mejora mediana de 0,66 desviaciones típicas. El efecto fue mucho menor en exámenes estandarizados que en los de la propia asignatura (<a href="https://doi.org/10.3102/0034654315581420">Kulik y Fletcher, Review of Educational Research 2016</a>).</p>
+
+  <h3>Por eso cada app de CampusIA se encarga con tres partes</h3>
+  <div class="encargo">
+    <div><b>1 · Qué recibe</b>Lo que el estudiante escribe o pega: un texto, unos datos, una pregunta, un caso.</div>
+    <div><b>2 · Qué devuelve</b>La forma exacta de la respuesta: cuántas partes, en qué orden, con qué extensión.</div>
+    <div><b>3 · Qué no debe hacer nunca</b>La restricción que la convierte en herramienta de aprendizaje: no dar la solución, no reescribir el trabajo, no revelar el diagnóstico antes de que el estudiante lo proponga.</div>
+  </div>
+  <p>✗ «Una app de anatomía» → ✓ «Una app que recibe la descripción de un caso clínico, devuelve tres preguntas de diagnóstico diferencial con pistas graduadas y nunca da el diagnóstico hasta que el estudiante lo propone».</p>
+  <p>La tercera parte es la que casi todo el mundo olvida, y es la que marca la diferencia: sin ella, la app es un ChatGPT con otro nombre. En CampusIA forma parte del encargo de cada app y la valida el profesorado responsable de la asignatura antes de construirla. Además, la IA da pistas y simula, pero nunca califica.</p>
+  <p class="cita">Las cifras del ensayo de Turquía son cambios relativos respecto al grupo sin IA. Los estudios citados son de matemáticas de secundaria y física universitaria: CampusIA propone medir el efecto en cada grado con los indicadores de la implantación.</p>
 </div></section>
 
 <section class="band" id="umh"><div class="wrap">
@@ -269,6 +305,9 @@ ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px
   <ul>
     <li><a href="https://fborrasumh.github.io/medicinia/">Propuesta MedicinIA, Facultad de Medicina UMH</a></li>
     <li><a href="https://fborrasumh.github.io/ia/">Herramientas IA para la academia: catálogo de apps (UMH)</a></li>
+    <li>Bastani H, Bastani O, Sungu A, et al. Generative AI without guardrails can harm learning: evidence from high school mathematics. <i>PNAS</i> 2025;122(26):e2422633122. <a href="https://doi.org/10.1073/pnas.2422633122">doi:10.1073/pnas.2422633122</a></li>
+    <li>Kestin G, Miller K, Klales A, et al. AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. <i>Scientific Reports</i> 2025. <a href="https://doi.org/10.1038/s41598-025-97652-6">doi:10.1038/s41598-025-97652-6</a></li>
+    <li>Kulik JA, Fletcher JD. Effectiveness of intelligent tutoring systems: a meta-analytic review. <i>Review of Educational Research</i> 2016;86(1):42–78. <a href="https://doi.org/10.3102/0034654315581420">doi:10.3102/0034654315581420</a></li>
   </ul>
 </div></footer>
 </body>
