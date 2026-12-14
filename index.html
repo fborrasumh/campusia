@@ -116,6 +116,11 @@ ul.clean{padding-left:20px;max-width:72ch}ul.clean li{margin-bottom:8px}
 .encargo div:last-child{border-top-color:var(--acc)}
 .encargo b{display:block;margin-bottom:4px}
 .cita{font-size:13.5px;color:var(--mut);max-width:80ch}
+.ng{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:24px;align-items:start;margin:8px 0 18px}
+.ng figure{margin:0}.ng img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
+.ng figcaption{font-size:13.5px;color:var(--mut);margin-top:8px}
+.ng blockquote{margin:0 0 1em;padding:4px 0 4px 14px;border-left:3px solid var(--acc);font-family:"Source Serif 4",Georgia,serif;font-size:19px}
+@media(max-width:760px){.ng{grid-template-columns:1fr}.ng figure{max-width:440px}}
 </style>
 <section class="band" id="evidencia"><div class="wrap">
   <h2>Una IA controlada para aprender, no un chatbot sin más</h2>
@@ -130,6 +135,21 @@ ul.clean{padding-left:20px;max-width:72ch}ul.clean li{margin-bottom:8px}
   <p>Con el chatbot sin restricciones, los estudiantes aprendieron menos que sin IA: la mayoría le pedía directamente la respuesta y copiaba, y además no percibían que aprendían menos. El tutor que no daba la respuesta evitó ese daño (<a href="https://doi.org/10.1073/pnas.2422633122">Bastani et al., PNAS 2025</a>).</p>
   <p>En Harvard, un ensayo aleatorizado en un curso de física comparó un tutor de IA diseñado con principios pedagógicos (participación activa, control de la carga cognitiva, avance paso a paso por cada parte del problema) con una clase presencial de aprendizaje activo. Con el tutor, la ganancia de aprendizaje fue más del doble, en una mediana de 49 minutos frente a 60, y los estudiantes se sintieron más implicados y motivados (<a href="https://doi.org/10.1038/s41598-025-97652-6">Kestin et al., Scientific Reports 2025</a>). Fueron dos lecciones de un solo curso, y los propios autores advierten que no debe sustituir a la docencia presencial.</p>
   <p>Antes de la IA generativa ya se sabía que la tutoría bien diseñada funciona: en 50 evaluaciones controladas de sistemas de tutoría inteligentes, los estudiantes superaron a los de clases convencionales en 46, con una mejora mediana de 0,66 desviaciones típicas. El efecto fue mucho menor en exámenes estandarizados que en los de la propia asignatura (<a href="https://doi.org/10.3102/0034654315581420">Kulik y Fletcher, Review of Educational Research 2016</a>).</p>
+
+  <h3>Un «modo estudio» no basta: la IA tiene que estar diseñada para aprender</h3>
+  <div class="ng">
+    <div>
+      <p>Andrew Ng, cofundador de Google Brain y de Coursera y uno de los divulgadores de IA con más alumnos del mundo, llegó en diciembre de 2026 a la misma conclusión que motiva CampusIA. En Fortune Brainstorm AI (San Francisco, 8 de diciembre) afirmó que un cuerpo creciente de investigación sólida muestra que los chatbots de IA son pésimos para aprender (<a href="https://fortune.com/2026/12/09/andrew-ng-ai-chatbots-terrible-for-learning-learnvector-coursera-brainstorm-ai/">Fortune, 9 dic. 2026</a>).</p>
+      <blockquote>«La descarga cognitiva lleva a la atrofia cognitiva». <span style="font:14px Inter,system-ui,sans-serif;color:var(--mut)">— Andrew Ng</span></blockquote>
+      <p>En su carta en <i>The Batch</i> lo explica: los chatbots están diseñados para darte la respuesta y hacer el trabajo por ti, y dejar que la IA piense por ti hace que aprendas y retengas menos. Además del ensayo de Turquía, cita que los estudiantes que usaron un agente de programación entendían peor su propio código, que desarrolladores que usaron IA en una tarea bajaron dos notas en un test inmediato y que, en un estudio en Brasil, los alumnos que perdieron el acceso a la IA rindieron peor que los que nunca lo tuvieron (<a href="https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn">Ng, The Batch, 11 dic. 2026</a>).</p>
+      <p>Advierte también que una pérdida del 17 % acumulada durante los 12 a 16 años de escolarización, y después, sería una pérdida de aprendizaje catastrófica para la sociedad, y que los «modos estudio» añadidos a los chatbots generales no la corrigen, porque el incentivo del producto sigue siendo dar la respuesta. Por eso ha fundado LearnVector, un laboratorio dedicado a que la IA mejore la inteligencia humana, con el respaldo de Coursera.</p>
+      <p>CampusIA parte del mismo diagnóstico y ya lo aplica: cada app nace para una asignatura, su restricción la fija el profesorado y el estudiante no puede desactivarla.</p>
+    </div>
+    <figure>
+      <img src="img/andrew-ng-learnvector.jpg" width="1092" height="1244" loading="lazy" alt="Publicación de Andrew Ng en X, 11 de diciembre de 2026: «Las empresas invierten miles de millones para que la IA sea más inteligente que los humanos. Necesitamos un esfuerzo similar para que la IA mejore la inteligencia humana. Por eso estoy creando @learnvectorai, un laboratorio de vanguardia para el desarrollo humano». Enlaza a la entrevista de Fortune «Los chatbots de IA son pésimos para el aprendizaje».">
+      <figcaption>Andrew Ng (<a href="https://x.com/AndrewYNg">@AndrewYNg</a>) en X, 11 de diciembre de 2026, con traducción automática de X.</figcaption>
+    </figure>
+  </div>
 
   <h3>Por eso cada app de CampusIA se encarga con tres partes</h3>
   <div class="encargo">
